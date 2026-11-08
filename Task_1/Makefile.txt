@@ -1,0 +1,11 @@
+CXX=g++
+CXXFLAGS=-Wall -Wextra -std=c++11
+TARGET=lab1_alpha
+
+all: $(TARGET)
+
+$(TARGET): main.cpp modAlphaCipher.cpp
+	$(CXX) $(CXXFLAGS) -o $(TARGET) main.cpp modAlphaCipher.cpp -lm
+
+clean:
+	rm -f $(TARGET)
