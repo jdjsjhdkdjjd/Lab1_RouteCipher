@@ -1,4 +1,3 @@
-
 #pragma once
 #include <vector>
 #include <string>
@@ -7,9 +6,9 @@
 class modAlphaCipher
 {
 private:
-    //  русские буквы добавлены в алфавит
+    // Изменено на русский алфавит (33 буквы)
     std::string alphaNum = "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ";
-    std::map<char, int> alphaMap; 
+    std::map<char, int> alphaMap;
     std::vector<int> key;
 
     std::vector<int> convert(const std::string& s);

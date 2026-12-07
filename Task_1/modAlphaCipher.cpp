@@ -1,10 +1,13 @@
 #include "modAlphaCipher.h"
+#include <stdexcept>
 
 modAlphaCipher::modAlphaCipher(const std::string& skey)
 {
     for (unsigned i = 0; i < alphaNum.size(); i++)
         alphaMap[alphaNum[i]] = i;
+    
     key = convert(skey);
+    if (key.empty()) throw std::invalid_argument("Empty key");
 }
 
 std::vector<int> modAlphaCipher::convert(const std::string& s)
